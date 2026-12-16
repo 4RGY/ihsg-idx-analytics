@@ -1,28 +1,28 @@
 # IHSG dan Saham IDX: Risiko vs Imbal Hasil
 
-Periode 16 Des 2021 sampai 16 Des 2026 (1199 hari bursa, 22 saham). Sumber harga: yahoo. Dibuat 2026-12-16 04:45 UTC.
+Periode 16 Des 2021 sampai 15 Des 2026 (1199 hari bursa, 21 saham). Sumber harga: yahoo. Dibuat 2026-12-16 19:56 UTC.
 
 ## Posisi IHSG
 
 | Ukuran | Nilai |
 |---|---|
-| Level terakhir | 5.091.40 |
-| Imbal hasil tahunan (CAGR) | -5,3% |
-| Imbal hasil tahun berjalan | -41,8% |
+| Level terakhir | 5.120.50 |
+| Imbal hasil tahunan (CAGR) | -5,2% |
+| Imbal hasil tahun berjalan | -41,5% |
 | Volatilitas tahunan | 18,3% |
 | Drawdown terdalam | -46,3% |
-| Posisi sekarang dari puncak | -44,3% |
+| Posisi sekarang dari puncak | -43,9% |
 | Rentang 52 minggu | 4.904 - 9.135 |
 | Hari ditutup naik | 52,0% |
 | VaR 95% harian | 1,75% |
 
 ## Yang paling menonjol
 
-- Sharpe tertinggi: **ADRO** (Adaro Energy), 0.59 dengan imbal hasil tahunan 31.0% dan volatilitas 43.0%.
-- Paling sensitif ke IHSG: **ARTO** (beta 1.58). Artinya pergerakan IHSG 1% cenderung diikuti 1.6%.
+- Sharpe tertinggi: **ADRO** (Adaro Energy), 0.59 dengan imbal hasil tahunan 31.2% dan volatilitas 43.0%.
+- Paling sensitif ke IHSG: **MDKA** (beta 1.44). Artinya pergerakan IHSG 1% cenderung diikuti 1.4%.
 - Drawdown terdalam paling ringan: **INDF** (-30.8%).
-- 15 dari 22 saham punya Sharpe negatif pada periode ini, artinya imbal hasilnya masih di bawah aset bebas risiko.
-- IHSG sendiri: -5.3% per tahun dengan volatilitas 18.3% dan drawdown terdalam -46.3%.
+- 14 dari 21 saham punya Sharpe negatif pada periode ini, artinya imbal hasilnya masih di bawah aset bebas risiko.
+- IHSG sendiri: -5.2% per tahun dengan volatilitas 18.3% dan drawdown terdalam -46.3%.
 - Dalam 1199 hari bursa, 52.0% hari ditutup naik. Hari terburuk 16 Oct 2026 (-11.57%), hari terbaik 09 Jun 2026 (7.57%).
 
 ## Metrik per saham
@@ -31,29 +31,28 @@ Diurutkan berdasarkan Sharpe. Aset bebas risiko yang dipakai 5,8% per tahun. `Va
 
 | Ticker | Emiten | CAGR 5 th | 1 tahun | Volatilitas | Sharpe | Beta | Max drawdown | VaR 95% | Korelasi IHSG |
 |---|---|---|---|---|---|---|---|---|---|
-| ADRO | Adaro Energy | 31,0% | 45,4% | 43,0% | 0,59 | 0,87 | -41,6% | 3,65% | 0,37 |
-| PTBA | Bukit Asam | 21,0% | 32,9% | 34,1% | 0,45 | 0,70 | -34,2% | 2,76% | 0,38 |
-| UNTR | United Tractors | 15,2% | -7,3% | 34,7% | 0,27 | 0,77 | -33,5% | 3,06% | 0,40 |
-| BMRI | Bank Mandiri | 9,0% | -11,8% | 31,1% | 0,10 | 1,13 | -44,0% | 2,89% | 0,67 |
-| ASII | Astra International | 7,5% | -10,7% | 31,3% | 0,06 | 0,86 | -40,2% | 2,70% | 0,50 |
-| ANTM | Aneka Tambang | 8,3% | -7,3% | 46,2% | 0,05 | 1,09 | -52,2% | 4,34% | 0,43 |
-| INDF | Indofood Sukses Makmur | 6,9% | 2,3% | 23,8% | 0,05 | 0,38 | -30,8% | 2,33% | 0,30 |
-| BBNI | Bank Negara Indonesia | 5,4% | -17,8% | 31,1% | -0,01 | 1,05 | -41,1% | 2,93% | 0,62 |
-| ISAT | Indosat | 1,7% | -37,3% | 45,8% | -0,09 | 1,04 | -58,0% | 4,09% | 0,42 |
-| AMRT | Sumber Alfaria Trijaya | -1,3% | -42,7% | 42,1% | -0,17 | 0,95 | -74,7% | 4,15% | 0,42 |
-| BBRI | Bank Rakyat Indonesia | -0,7% | -15,8% | 30,3% | -0,21 | 1,12 | -51,3% | 2,82% | 0,68 |
-| BBCA | Bank Central Asia | -1,6% | -26,8% | 27,4% | -0,27 | 0,97 | -51,8% | 2,51% | 0,65 |
-| ICBP | Indofood CBP | -2,7% | -17,3% | 28,1% | -0,30 | 0,52 | -54,5% | 2,92% | 0,34 |
-| MDKA | Merdeka Copper Gold | -13,1% | -21,3% | 56,9% | -0,33 | 1,44 | -81,8% | 5,58% | 0,46 |
-| EXCL | XL Axiata | -8,3% | -32,9% | 41,5% | -0,34 | 0,98 | -67,5% | 3,62% | 0,43 |
-| TLKM | Telkom Indonesia | -7,3% | -35,2% | 33,7% | -0,39 | 0,99 | -51,9% | 3,10% | 0,54 |
-| UNVR | Unilever Indonesia | -15,0% | -35,4% | 41,0% | -0,51 | 0,72 | -79,3% | 3,60% | 0,32 |
-| KLBF | Kalbe Farma | -13,1% | -37,5% | 34,8% | -0,54 | 0,65 | -69,6% | 3,29% | 0,34 |
-| JKSE | IHSG (indeks gabungan) | -5,3% | -40,8% | 18,3% | -0,60 | 1,00 | -46,3% | 1,75% | 1,00 |
-| CPIN | Charoen Pokphand Indonesia | -17,3% | -51,8% | 34,5% | -0,67 | 0,71 | -63,1% | 3,20% | 0,38 |
-| SMGR | Semen Indonesia | -27,4% | -49,4% | 41,9% | -0,79 | 1,09 | -82,5% | 4,08% | 0,47 |
-| GOTO | GoTo Gojek Tokopedia | -46,8% | -64,6% | 60,8% | -0,87 | 1,08 | -94,3% | 6,06% | 0,33 |
-| ARTO | Bank Jago | -51,7% | -75,8% | 63,8% | -0,90 | 1,58 | -97,4% | 6,40% | 0,45 |
+| ADRO | Adaro Energy | 31,2% | 43,2% | 43,0% | 0,59 | 0,87 | -41,6% | 3,65% | 0,37 |
+| PTBA | Bukit Asam | 21,2% | 32,6% | 34,1% | 0,45 | 0,70 | -34,2% | 2,76% | 0,38 |
+| UNTR | United Tractors | 15,3% | -5,0% | 34,7% | 0,27 | 0,77 | -33,5% | 3,06% | 0,40 |
+| BMRI | Bank Mandiri | 9,2% | -13,8% | 31,1% | 0,11 | 1,13 | -44,0% | 2,90% | 0,67 |
+| ASII | Astra International | 7,9% | -9,4% | 31,3% | 0,07 | 0,86 | -40,2% | 2,70% | 0,50 |
+| INDF | Indofood Sukses Makmur | 7,2% | 3,3% | 23,8% | 0,06 | 0,38 | -30,8% | 2,33% | 0,30 |
+| ANTM | Aneka Tambang | 8,4% | -7,9% | 46,2% | 0,06 | 1,09 | -52,2% | 4,34% | 0,43 |
+| BBNI | Bank Negara Indonesia | 5,4% | -18,9% | 31,2% | -0,01 | 1,06 | -41,1% | 2,94% | 0,62 |
+| ISAT | Indosat | 2,3% | -34,6% | 45,8% | -0,08 | 1,04 | -58,0% | 4,09% | 0,42 |
+| AMRT | Sumber Alfaria Trijaya | -1,3% | -43,4% | 42,1% | -0,17 | 0,96 | -74,7% | 4,15% | 0,42 |
+| BBRI | Bank Rakyat Indonesia | -0,3% | -15,5% | 30,3% | -0,20 | 1,12 | -51,3% | 2,82% | 0,68 |
+| BBCA | Bank Central Asia | -1,8% | -28,3% | 27,4% | -0,27 | 0,97 | -51,8% | 2,51% | 0,65 |
+| ICBP | Indofood CBP | -2,1% | -15,4% | 28,1% | -0,28 | 0,52 | -54,5% | 2,92% | 0,34 |
+| MDKA | Merdeka Copper Gold | -12,9% | -20,1% | 56,9% | -0,33 | 1,44 | -81,8% | 5,58% | 0,46 |
+| EXCL | XL Axiata | -7,9% | -32,1% | 41,5% | -0,33 | 0,98 | -67,5% | 3,62% | 0,43 |
+| TLKM | Telkom Indonesia | -6,9% | -36,6% | 33,7% | -0,38 | 0,99 | -51,9% | 3,10% | 0,54 |
+| UNVR | Unilever Indonesia | -15,0% | -35,4% | 41,0% | -0,51 | 0,73 | -79,3% | 3,60% | 0,32 |
+| KLBF | Kalbe Farma | -12,6% | -37,3% | 34,8% | -0,53 | 0,65 | -69,6% | 3,29% | 0,34 |
+| JKSE | IHSG (indeks gabungan) | -5,2% | -40,5% | 18,3% | -0,60 | 1,00 | -46,3% | 1,75% | 1,00 |
+| CPIN | Charoen Pokphand Indonesia | -16,9% | -51,6% | 34,5% | -0,66 | 0,71 | -62,3% | 3,20% | 0,38 |
+| SMGR | Semen Indonesia | -27,1% | -49,9% | 41,9% | -0,78 | 1,09 | -82,5% | 4,08% | 0,48 |
+| GOTO | GoTo Gojek Tokopedia | -46,9% | -64,6% | 60,8% | -0,87 | 1,08 | -94,3% | 6,07% | 0,33 |
 
 ## Musiman IHSG per bulan
 
@@ -70,7 +69,7 @@ Diurutkan berdasarkan Sharpe. Aset bebas risiko yang dipakai 5,8% per tahun. `Va
 | Sep | -1,60% | 20% | 5 |
 | Okt | -3,34% | 60% | 5 |
 | Nov | 1,89% | 60% | 5 |
-| Des | -0,87% | 33% | 6 |
+| Des | -0,78% | 33% | 6 |
 
 ## Korelasi harian
 

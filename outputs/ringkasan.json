@@ -1,24 +1,24 @@
 {
   "sumber": "yahoo",
   "rf": 0.0575,
-  "periode": "2021-12-16..2026-12-16",
+  "periode": "2021-12-16..2026-12-15",
   "ihsg": {
-    "level_terakhir": 5091.39990234375,
-    "tanggal_terakhir": "2026-12-16 00:00:00",
+    "level_terakhir": 5120.5029296875,
+    "tanggal_terakhir": "2026-12-15 00:00:00",
     "tanggal_mulai": "2021-12-16 00:00:00",
     "hari_observasi": 1199,
-    "ret_tahunan": -0.05296918947116236,
-    "volatilitas": 0.18331830130287746,
+    "ret_tahunan": -0.05183305202483446,
+    "volatilitas": 0.18323853026731332,
     "max_drawdown": -0.46311460644415625,
-    "drawdown_sekarang": -0.4426308698170064,
+    "drawdown_sekarang": -0.4394448837724195,
     "hari_terbaik": "(Timestamp('2026-06-09 00:00:00'), 0.07572076989244825)",
     "hari_terburuk": "(Timestamp('2026-10-16 00:00:00'), -0.11574015900213686)",
     "tertinggi_52m": 9134.7001953125,
     "terendah_52m": 4904.287109375,
-    "ret_ytd": -0.4180014661612462,
-    "ekuitas_akhir": 0.7720327471656245,
+    "ret_ytd": -0.4146746956130254,
+    "ekuitas_akhir": 0.776445775130819,
     "var95_harian": 0.01748149450478674,
     "hari_naik": 0.5200333889816361
   },
-  "saham_dianalisis": 22
+  "saham_dianalisis": 21
 }
