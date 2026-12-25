@@ -1,6 +1,6 @@
 # IHSG dan Saham IDX: Risiko vs Imbal Hasil
 
-Periode 23 Des 2021 sampai 23 Des 2026 (1200 hari bursa, 22 saham). Sumber harga: yahoo. Dibuat 2026-12-24 17:17 UTC.
+Periode 23 Des 2021 sampai 23 Des 2026 (1200 hari bursa, 21 saham). Sumber harga: yahoo. Dibuat 2026-12-25 17:14 UTC.
 
 ## Posisi IHSG
 
@@ -21,7 +21,7 @@ Periode 23 Des 2021 sampai 23 Des 2026 (1200 hari bursa, 22 saham). Sumber harga
 - Sharpe tertinggi: **ADRO** (Adaro Energy), 0.63 dengan imbal hasil tahunan 32.6% dan volatilitas 42.8%.
 - Paling sensitif ke IHSG: **ARTO** (beta 1.58). Artinya pergerakan IHSG 1% cenderung diikuti 1.6%.
 - Drawdown terdalam paling ringan: **INDF** (-30.8%).
-- 15 dari 22 saham punya Sharpe negatif pada periode ini, artinya imbal hasilnya masih di bawah aset bebas risiko.
+- 14 dari 21 saham punya Sharpe negatif pada periode ini, artinya imbal hasilnya masih di bawah aset bebas risiko.
 - IHSG sendiri: -4.8% per tahun dengan volatilitas 18.4% dan drawdown terdalam -46.3%.
 - Dalam 1200 hari bursa, 52.0% hari ditutup naik. Hari terburuk 16 Oct 2026 (-11.57%), hari terbaik 09 Jun 2026 (7.57%).
 
@@ -42,7 +42,6 @@ Diurutkan berdasarkan Sharpe. Aset bebas risiko yang dipakai 5,8% per tahun. `Va
 | ISAT | Indosat | 3,0% | -39,1% | 45,8% | -0,06 | 1,03 | -58,0% | 4,09% | 0,41 |
 | AMRT | Sumber Alfaria Trijaya | -0,4% | -38,8% | 42,2% | -0,15 | 0,95 | -74,7% | 4,15% | 0,41 |
 | BBRI | Bank Rakyat Indonesia | 0,5% | -10,5% | 30,4% | -0,17 | 1,13 | -51,3% | 2,82% | 0,68 |
-| BBCA | Bank Central Asia | -0,8% | -23,5% | 27,5% | -0,24 | 0,98 | -51,8% | 2,51% | 0,65 |
 | ICBP | Indofood CBP | -2,4% | -12,2% | 28,2% | -0,29 | 0,52 | -54,5% | 2,94% | 0,34 |
 | EXCL | XL Axiata | -7,6% | -37,2% | 41,6% | -0,32 | 0,98 | -67,5% | 3,64% | 0,43 |
 | MDKA | Merdeka Copper Gold | -14,2% | -18,5% | 56,9% | -0,35 | 1,44 | -81,8% | 5,58% | 0,46 |
