@@ -1,6 +1,6 @@
 # IHSG dan Saham IDX: Risiko vs Imbal Hasil
 
-Periode 30 Des 2021 sampai 30 Des 2026 (1198 hari bursa, 21 saham). Sumber harga: yahoo. Dibuat 2026-12-31 17:55 UTC.
+Periode 30 Des 2021 sampai 30 Des 2026 (1198 hari bursa, 21 saham). Sumber harga: yahoo. Dibuat 2027-01-01 18:14 UTC.
 
 ## Posisi IHSG
 
@@ -18,7 +18,7 @@ Periode 30 Des 2021 sampai 30 Des 2026 (1198 hari bursa, 21 saham). Sumber harga
 
 ## Yang paling menonjol
 
-- Sharpe tertinggi: **ADRO** (Adaro Energy), 0.52 dengan imbal hasil tahunan 28.2% dan volatilitas 42.8%.
+- Sharpe tertinggi: **PTBA** (Bukit Asam), 0.40 dengan imbal hasil tahunan 19.5% dan volatilitas 34.1%.
 - Paling sensitif ke IHSG: **ARTO** (beta 1.58). Artinya pergerakan IHSG 1% cenderung diikuti 1.6%.
 - Drawdown terdalam paling ringan: **INDF** (-30.8%).
 - 15 dari 21 saham punya Sharpe negatif pada periode ini, artinya imbal hasilnya masih di bawah aset bebas risiko.
@@ -31,12 +31,12 @@ Diurutkan berdasarkan Sharpe. Aset bebas risiko yang dipakai 5,8% per tahun. `Va
 
 | Ticker | Emiten | CAGR 5 th | 1 tahun | Volatilitas | Sharpe | Beta | Max drawdown | VaR 95% | Korelasi IHSG |
 |---|---|---|---|---|---|---|---|---|---|
-| ADRO | Adaro Energy | 28,2% | 52,9% | 42,8% | 0,52 | 0,86 | -41,6% | 3,65% | 0,37 |
 | PTBA | Bukit Asam | 19,5% | 27,1% | 34,1% | 0,40 | 0,70 | -34,2% | 2,75% | 0,38 |
 | UNTR | United Tractors | 13,7% | -15,1% | 34,8% | 0,23 | 0,76 | -33,5% | 3,06% | 0,40 |
 | BMRI | Bank Mandiri | 11,2% | -6,8% | 31,1% | 0,17 | 1,13 | -44,0% | 2,90% | 0,67 |
 | ASII | Astra International | 8,1% | -10,2% | 31,3% | 0,08 | 0,86 | -40,2% | 2,76% | 0,50 |
 | INDF | Indofood Sukses Makmur | 7,4% | 10,9% | 23,9% | 0,07 | 0,39 | -30,8% | 2,34% | 0,30 |
+| ANTM | Aneka Tambang | 7,9% | -8,1% | 46,3% | 0,05 | 1,09 | -52,2% | 4,34% | 0,43 |
 | BBNI | Bank Negara Indonesia | 5,5% | -17,0% | 31,2% | -0,01 | 1,06 | -41,1% | 2,94% | 0,62 |
 | ISAT | Indosat | 1,6% | -39,2% | 45,7% | -0,09 | 1,03 | -58,0% | 4,09% | 0,41 |
 | BBRI | Bank Rakyat Indonesia | 1,0% | -8,1% | 30,4% | -0,16 | 1,12 | -51,3% | 2,82% | 0,68 |
@@ -75,19 +75,19 @@ Diurutkan berdasarkan Sharpe. Aset bebas risiko yang dipakai 5,8% per tahun. `Va
 
 Korelasi imbal hasil harian antar saham teratas dan IHSG. Nilai 1 berarti bergerak persis sama.
 
-| | ADRO | AMRT | ASII | BBNI | BBRI | BMRI | INDF | ISAT | PTBA | UNTR | JKSE |
+| | AMRT | ANTM | ASII | BBNI | BBRI | BMRI | INDF | ISAT | PTBA | UNTR | JKSE |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| **ADRO** | 1,00 | 0,12 | 0,22 | 0,18 | 0,23 | 0,26 | 0,08 | 0,18 | 0,48 | 0,43 | 0,37 |
-| **AMRT** | 0,12 | 1,00 | 0,19 | 0,28 | 0,26 | 0,30 | 0,18 | 0,17 | 0,15 | 0,17 | 0,41 |
-| **ASII** | 0,22 | 0,19 | 1,00 | 0,36 | 0,38 | 0,39 | 0,18 | 0,17 | 0,26 | 0,34 | 0,50 |
-| **BBNI** | 0,18 | 0,28 | 0,36 | 1,00 | 0,67 | 0,66 | 0,26 | 0,26 | 0,25 | 0,19 | 0,62 |
-| **BBRI** | 0,23 | 0,26 | 0,38 | 0,67 | 1,00 | 0,65 | 0,23 | 0,29 | 0,26 | 0,24 | 0,68 |
-| **BMRI** | 0,26 | 0,30 | 0,39 | 0,66 | 0,65 | 1,00 | 0,20 | 0,31 | 0,29 | 0,25 | 0,67 |
-| **INDF** | 0,08 | 0,18 | 0,18 | 0,26 | 0,23 | 0,20 | 1,00 | 0,14 | 0,10 | 0,11 | 0,30 |
-| **ISAT** | 0,18 | 0,17 | 0,17 | 0,26 | 0,29 | 0,31 | 0,14 | 1,00 | 0,16 | 0,14 | 0,41 |
-| **PTBA** | 0,48 | 0,15 | 0,26 | 0,25 | 0,26 | 0,29 | 0,10 | 0,16 | 1,00 | 0,42 | 0,38 |
-| **UNTR** | 0,43 | 0,17 | 0,34 | 0,19 | 0,24 | 0,25 | 0,11 | 0,14 | 0,42 | 1,00 | 0,40 |
-| **JKSE** | 0,37 | 0,41 | 0,50 | 0,62 | 0,68 | 0,67 | 0,30 | 0,41 | 0,38 | 0,40 | 1,00 |
+| **AMRT** | 1,00 | 0,16 | 0,19 | 0,28 | 0,26 | 0,30 | 0,18 | 0,17 | 0,15 | 0,17 | 0,41 |
+| **ANTM** | 0,16 | 1,00 | 0,21 | 0,18 | 0,20 | 0,21 | 0,09 | 0,18 | 0,28 | 0,27 | 0,43 |
+| **ASII** | 0,19 | 0,21 | 1,00 | 0,36 | 0,38 | 0,39 | 0,18 | 0,17 | 0,26 | 0,34 | 0,50 |
+| **BBNI** | 0,28 | 0,18 | 0,36 | 1,00 | 0,67 | 0,66 | 0,26 | 0,26 | 0,25 | 0,19 | 0,62 |
+| **BBRI** | 0,26 | 0,20 | 0,38 | 0,67 | 1,00 | 0,65 | 0,23 | 0,29 | 0,26 | 0,24 | 0,68 |
+| **BMRI** | 0,30 | 0,21 | 0,39 | 0,66 | 0,65 | 1,00 | 0,20 | 0,31 | 0,29 | 0,25 | 0,67 |
+| **INDF** | 0,18 | 0,09 | 0,18 | 0,26 | 0,23 | 0,20 | 1,00 | 0,14 | 0,10 | 0,11 | 0,30 |
+| **ISAT** | 0,17 | 0,18 | 0,17 | 0,26 | 0,29 | 0,31 | 0,14 | 1,00 | 0,16 | 0,14 | 0,41 |
+| **PTBA** | 0,15 | 0,28 | 0,26 | 0,25 | 0,26 | 0,29 | 0,10 | 0,16 | 1,00 | 0,42 | 0,38 |
+| **UNTR** | 0,17 | 0,27 | 0,34 | 0,19 | 0,24 | 0,25 | 0,11 | 0,14 | 0,42 | 1,00 | 0,40 |
+| **JKSE** | 0,41 | 0,43 | 0,50 | 0,62 | 0,68 | 0,67 | 0,30 | 0,41 | 0,38 | 0,40 | 1,00 |
 
 ## Gambar
 
